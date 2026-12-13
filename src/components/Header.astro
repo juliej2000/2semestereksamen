@@ -1,79 +1,157 @@
 
 <header class="header">
+
+  <!-- Logo -->
+   <!-- Bare en placeholder for billedet der kommer ind -->
   <a href="/" class="logo">
     <span>MUCH</span>
     <span>MORE</span>
     <span>WATER</span>
   </a>
 
-  <button class="burger" aria-label="Åbn menu">
+  <!-- Burgerknap -->
+  <button class="burger" aria-label="Åbn menu" aria-expanded="false">
     <span></span>
     <span></span>
     <span></span>
   </button>
+
 </header>
 
+<!-- Navigation -->
+<nav class="nav">
+  <a href="/">HOME <span>›</span></a>
+  <a href="/products">PRODUCTS <span>›</span></a>
+  <a href="/technology">TECHNOLOGY <span>›</span></a>
+  <a href="/water-solutions">WATER SOLUTIONS <span>›</span></a>
+  <a href="/references">REFERENCES <span>›</span></a>
+  <a href="/about">ABOUT US / CONTACT <span>›</span></a>
+</nav>
+
 <style>
-  /* MOBILE FIRST */
 
+/* MOBILE FIRST */
+
+/* Header */
+.header {
+  width: 100%;
+  height: 106px;
+  background-color: #102B3F;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+/* Logo */
+
+
+/* Burger */
+.burger {
+  width: 50px;
+  height: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2px 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.burger span {
+  width: 100%;
+  height: 3px;
+  background-color: white;
+  transition: 0.3s;
+}
+
+/* Navigation */
+.nav {
+  display: none;
+  flex-direction: column;
+  background-color: #102B3F;
+  padding: 0 15px;
+}
+
+.nav.open {
+  display: flex;
+}
+
+/* Links */
+.nav a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 2px;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  border-bottom: 1px solid #C4DDE5;
+}
+
+/* Pile */
+.nav a span {
+  color: #C4DDE5;
+  font-size: 22px;
+  font-weight: 300;
+}
+
+/* Hover */
+.nav a:hover {
+  color: #C4DDE5;
+}
+
+/* TABLET */
+@media (min-width: 768px) {
   .header {
-    width: 100%;
-    height: 106px;
-    background-color: #102e40;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0 20px;
-    box-sizing: border-box;
+    padding: 0 30px;
   }
 
-  /* Logo */
-  .logo {
-    width: 70px;
-    height: 70px;
-    background-color: #00aeef;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    padding: 6px;
-    box-sizing: border-box;
-    color: white;
-    text-decoration: none;
-    font-size: 12px;
-    font-weight: bold;
-    line-height: 11px;
+  .nav {
+    padding: 0 30px;
+  }
+}
+
+/* DESKTOP */
+@media (min-width: 1024px) {
+  .header {
+    padding: 0 40px;
   }
 
-  /* Burger menu */
-  .burger {
-    width: 50px;
-    height: 40px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    padding: 2px 0;
-    border: none;
-    background: none;
-    cursor: pointer;
+  .nav {
+    padding: 0 40px;
   }
+}
 
-  .burger span {
-    width: 100%;
-    height: 3px;
-    background-color: white;
-  }
-
-  /* TABLET */
-  @media (min-width: 768px) {
-    .header {
-      padding: 0 30px;
-    }
-  }
-
-  /* DESKTOP */
-  @media (min-width: 1024px) {
-    .header {
-      padding: 0 40px;
-    }
-  }
 </style>
+
+<script>
+  const burger = document.querySelector(".burger");
+  const nav = document.querySelector(".nav");
+
+  burger?.addEventListener("click", () => {
+    nav?.classList.toggle("open");
+
+    const isOpen = nav?.classList.contains("open");
+
+    burger.setAttribute("aria-expanded", String(isOpen));
+    burger.setAttribute(
+      "aria-label",
+      isOpen ? "Luk menu" : "Åbn menu"
+    );
+  });
+
+  // Luk menuen når man klikker på et link
+  nav?.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      nav?.classList.remove("open");
+      burger?.setAttribute("aria-expanded", "false");
+      burger?.setAttribute("aria-label", "Åbn menu");
+    });
+  });
+</script>
+
