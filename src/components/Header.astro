@@ -1,0 +1,79 @@
+
+<header class="header">
+  <a href="/" class="logo">
+    <span>MUCH</span>
+    <span>MORE</span>
+    <span>WATER</span>
+  </a>
+
+  <button class="burger" aria-label="Åbn menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</header>
+
+<style>
+  /* MOBILE FIRST */
+
+  .header {
+    width: 100%;
+    height: 106px;
+    background-color: #102e40;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    box-sizing: border-box;
+  }
+
+  /* Logo */
+  .logo {
+    width: 70px;
+    height: 70px;
+    background-color: #00aeef;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 6px;
+    box-sizing: border-box;
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 11px;
+  }
+
+  /* Burger menu */
+  .burger {
+    width: 50px;
+    height: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 2px 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+  }
+
+  .burger span {
+    width: 100%;
+    height: 3px;
+    background-color: white;
+  }
+
+  /* TABLET */
+  @media (min-width: 768px) {
+    .header {
+      padding: 0 30px;
+    }
+  }
+
+  /* DESKTOP */
+  @media (min-width: 1024px) {
+    .header {
+      padding: 0 40px;
+    }
+  }
+</style>
