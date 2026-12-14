@@ -1,0 +1,334 @@
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Logo og sociale medier -->
+    <div class="footer-brand">
+      <img
+        src="/public/images/-----"
+        alt="Much More Water logo"
+        class="footer-logo"
+      />
+
+      <div class="social-links">
+
+        <a href="https://www.linkedin.com/company/muchmorewater/?originalSubdomain=dk"
+          aria-label="LinkedIn">
+          <span><!-- mangler icon --></span>
+        </a>
+
+        <a href="#"
+          aria-label="YouTube">
+          <span><!-- mangler icon --></span>
+        </a>
+
+      </div>
+    </div>
+
+    <!-- Br linje -->
+    <div class="footer-divider"></div>
+
+    <!-- Footer indhold -->
+    <div class="footer-content">
+
+      <!-- Water Technologies & Solutions -->
+      <div class="footer-section_water-section">
+        <h2>Water Technologies & Solutions</h2>
+
+        <div class="footer-undertitel">
+          <p>Mobile water purification systems</p>
+          <p>Advanced filtration technologies</p>
+          <p>The importance of clean water in crisis</p>
+        </div>
+      </div>
+
+      <!-- Company -->
+      <div class="footer-section_company-section">
+        <h2>Company</h2>
+
+        <div class="footer-undertitel">
+          <p>We are part of Ellegaard Group</p>
+          <p>Global values</p>
+          <p>Mission Statement</p>
+        </div>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-section_contact-section">
+        <h2>Contact us</h2>
+
+        <div class="contact-grid">
+
+          <div class="contact-info">
+            <p>
+              MuchMoreWater A/S<br>
+              Øde Hastrupvej 65<br>
+              4000 Roskilde, Denmark
+            </p>
+          </div>
+
+          <div class="contact-info">
+            <p>
+              +45 40 403 403<br>
+              info@muchmorewater.com
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Br linje -->
+    <div class="footer-divider"></div>
+
+    <!-- BUNDEN AF FOOTER -->
+    <div class="footer-bottom">
+
+      <p>MuchMoreWater</p>
+
+      <a href="https://muchmorewater.com/privacy-policy-2/">
+        Privacy Policy
+      </a>
+
+      <p>CVR: 26302676</p>
+
+    </div>
+
+  </div>
+</footer>
+
+
+<style>
+
+/* =================================
+   FOOTER - MOBILE FIRST
+================================= */
+
+.footer {
+  background-color: #102B3F;
+  color: #FFFFFF;
+  padding: 40px 25px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.footer-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* LOGO */
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.footer-logo {
+  width: 100px;
+  height: auto;
+  display: block;
+}
+
+/* SOCIALE MEDIER */
+
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.social-links a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 25px;
+  height: 23px;
+  border-radius: 2px;
+}
+
+/* LINJER */
+
+.footer-divider {
+  border-top: 1px solid #C4DDE5;
+  margin: 25px 0;
+}
+
+/* FOOTER INDHOLD */
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.footer h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
+.footer-undertitel {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.footer-undertitel p {
+  color: #FFFFFF;
+  font-size: 15px;
+  line-height: 1.4;
+  margin: 0;
+}
+
+/* CONTACT */
+
+.contact-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-info p {
+  color: #FFFFFF;
+  font-size: 15px;
+  line-height: 1.4;
+  margin: 0;
+}
+
+/* LINKS */
+
+.footer a {
+  color: #FFFFFF;
+}
+
+.footer a:hover {
+  opacity: 0.7;
+}
+
+/* FOOTER BUND */
+
+.footer-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.footer-bottom p,
+.footer-bottom a {
+  color: #FFFFFF;
+  font-size: 14px;
+  margin: 0;
+}
+
+.footer-bottom a {
+  text-decoration: none;
+}
+
+
+/* =================================
+   TABLET / DESKTOP
+================================= */
+
+@media (min-width: 768px) {
+
+  .footer {
+    padding: 30px 4%;
+  }
+
+  /* LOGO I MIDTEN */
+
+  .footer-brand {
+    margin-bottom: 25px;
+  }
+
+  .footer-logo {
+    width: 65px;
+  }
+
+  .social-links a {
+    width: 22px;
+    height: 21px;
+    font-size: 14px;
+  }
+
+  /* TRE KOLONNER */
+
+  .footer-content {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 0.6fr;
+    gap: 35px;
+    padding: 10px 15px;
+  }
+
+  .footer h2 {
+    font-size: 15px;
+    margin-bottom: 12px;
+  }
+
+  .footer-undertitel p,
+  .contact-info p {
+    font-size: 13px;
+    line-height: 1.35;
+  }
+
+  /* CONTACT */
+
+  .contact-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  /* BUNDEN */
+
+  .footer-bottom {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 0.6fr;
+    gap: 35px;
+    padding: 0 15px;
+  }
+
+  .footer-bottom p,
+  .footer-bottom a {
+    font-size: 13px;
+  }
+
+}
+
+
+/* =================================
+   STØRRE DESKTOP
+================================= */
+
+@media (min-width: 1100px) {
+
+  .footer {
+    padding: 35px 3%;
+  }
+
+  .footer-content {
+    grid-template-columns: 1.2fr 1fr 0.6fr;
+    gap: 35px;
+    padding: 15px;
+  }
+
+  .footer h2 {
+    font-size: 15px;
+  }
+
+  .footer-undertitel p,
+  .contact-info p {
+    font-size: 13px;
+  }
+
+  .footer-bottom {
+    grid-template-columns: 1.2fr 1fr 0.6fr;
+  }
+
+}
+
+</style>
