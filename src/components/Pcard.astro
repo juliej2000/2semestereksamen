@@ -1,0 +1,18 @@
+---
+const {product} = Astro.props;
+---
+
+<article>
+    <!-- <img src={'https://xtokbbjalzkmmcsnialz.supabase.co/storage/v1/object/public/products/${product.id}.webp'} alt="produktbillede" /> -->
+
+    <h3>{product.title}</h3>
+
+</article>
+
+<style>
+    h3,
+    p{
+        padding: 0;
+        margin: 0;
+    }
+</style>

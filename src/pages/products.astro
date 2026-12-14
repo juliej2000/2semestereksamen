@@ -2,10 +2,61 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import Pcard from '../components/Pcard.astro';
+
+const url = "https://xtokbbjalzkmmcsnialz.supabase.co/rest/v1/Products?select=*";
+const key = "sb_publishable_i8ONFlKXG28rDG-UvyGSvA_7BrG5rxA";
+
+const options = {
+	headers: {
+		"apikey": key,
+	},
+};
+
+const data = await fetch(url, options).then((res) => res.json());
+console.log(data);
+
+// sti til billeder gennem supabasen - skal lige finde ud af det...
+// const imgurl="https://xtokbbjalzkmmcsnialz.supabase.co/storage/v1/object/public/products/";
+
+fetch("https://xtokbbjalzkmmcsnialz.supabase.co/rest/v1/Products?select=*",
+	{
+		headers: {
+			"apikey": "sb_publishable_i8ONFlKXG28rDG-UvyGSvA_7BrG5rxA",
+		},
+	}
+)
+	.then((res) => res.json())
+	.then(showData);
+
+	function showData(products) {
+		console.log(products);
+	}
+
 ---
+
 
 <Layout>
 	<Header />
-	<index />
+	<main>
+		<h1>Supabase test</h1>
+		<h2>Product List</h2>
+		<section>
+			<!-- {data.map((element) => <Pcard product={element} />)} -->
+		</section>
+
+		<!-- <h1>Products</h1>
+		<div class="product-grid">
+			{data.map((product) => <Pcard {product} />)}
+		</div> -->
+	</main>
 	<Footer />
 </Layout>
+
+<style>
+	section {
+		display: grid;
+		grid-template-columns: 1fr 1fr 1fr;
+		gap: 1rem;
+	}
+</style>
