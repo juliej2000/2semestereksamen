@@ -4,59 +4,45 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Pcard from '../components/Pcard.astro';
 
-const url = "https://xtokbbjalzkmmcsnialz.supabase.co/rest/v1/Products?select=*";
-const key = "sb_publishable_i8ONFlKXG28rDG-UvyGSvA_7BrG5rxA";
+import { createClient } from '@supabase/supabase-js';
 
-const options = {
-	headers: {
-		"apikey": key,
-	},
-};
+// Opsætning af Supabase
+const supabaseUrl = 'https://xtokbbjalzkmmcsnialz.supabase.co';
+const supabaseKey = 'sb_publishable_i8ONFlKXG28rDG-UvyGSvA_7BrG5rxA';
+const supabase = createClient(supabaseUrl, supabaseKey);
 
-const data = await fetch(url, options).then((res) => res.json());
-console.log(data);
+// Hent data fra tabellen "Products"
+const { data: products, error } = await supabase
+  .from('Products')
+  .select('*');
 
-// sti til billeder gennem supabasen - skal lige finde ud af det...
-// const imgurl="https://xtokbbjalzkmmcsnialz.supabase.co/storage/v1/object/public/products/";
-
-fetch("https://xtokbbjalzkmmcsnialz.supabase.co/rest/v1/Products?select=*",
-	{
-		headers: {
-			"apikey": "sb_publishable_i8ONFlKXG28rDG-UvyGSvA_7BrG5rxA",
-		},
-	}
-)
-	.then((res) => res.json())
-	.then(showData);
-
-	function showData(products) {
-		console.log(products);
-	}
-
+if (error) {
+  console.error('Fejl ved hentning af data:', error);
+}
 ---
-
 
 <Layout>
 	<Header />
 	<main>
 		<h1>Supabase test</h1>
 		<h2>Product List</h2>
-		<section>
-			<!-- {data.map((element) => <Pcard product={element} />)} -->
+		
+		<section class="product-grid">
+			{products ? (
+				products.map((product) => <Pcard product={product} />)
+			) : (
+				<p>Ingen produkter fundet eller fejl i forbindelseen.</p>
+			)}
 		</section>
-
-		<!-- <h1>Products</h1>
-		<div class="product-grid">
-			{data.map((product) => <Pcard {product} />)}
-		</div> -->
 	</main>
 	<Footer />
 </Layout>
 
 <style>
-	section {
+	.product-grid {
 		display: grid;
-		grid-template-columns: 1fr 1fr 1fr;
-		gap: 1rem;
+		grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+		gap: 2rem;
+		padding: 1rem;
 	}
 </style>
