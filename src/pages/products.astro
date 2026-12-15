@@ -6,6 +6,11 @@ import Pcard from '../components/Pcard.astro';
 
 import { createClient } from '@supabase/supabase-js';
 
+
+  console.log("Denne besked ses i browserens konsol!");
+
+
+	
 // Opsætning af Supabase
 const supabaseUrl = 'https://xtokbbjalzkmmcsnialz.supabase.co';
 const supabaseKey = 'sb_publishable_i8ONFlKXG28rDG-UvyGSvA_7BrG5rxA';
@@ -20,6 +25,7 @@ if (error) {
   console.error('Fejl ved hentning af data:', error);
 }
 ---
+
 
 <Layout>
 	<Header />
