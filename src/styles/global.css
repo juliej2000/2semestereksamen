@@ -52,3 +52,22 @@ footer a {
   font-weight: regular;
   font-size: 12px;
 }
+
+@media (min-width: 768px) {
+  main h1{
+    font-size: 30px;
+  }
+
+  main h2{
+    font-size: 30px;
+  }
+
+  main p {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  main a {
+    font-size: 16px;
+  }
+}
