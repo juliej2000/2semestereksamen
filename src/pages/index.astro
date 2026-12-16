@@ -8,55 +8,62 @@ import globalStyles from '../styles/global.css';
 <Layout>
 	<Header />
 	<main>
-	<section class="hero">
+		<section class="hero">
+			<div class="hero-content">
+				<img src="/public/images/reklamepåstrand.webp" alt="Much More Water hero sektion">
+			</div>
+		</section>
+		<!-- WHO ARE WE -->
+    	<section class="who-section">
 
-	</section>
-	<!-- WHO ARE WE -->
-    <section class="who-section">
+      		<div class="who-text">
+        		<h1>Who are we?</h1>
 
-      <div class="who-text">
-        <h1>Who are we?</h1>
+        		<p>
+				At MuchMoreWater, we are dedicated to providing life-saving, mobile water purification systems for military, humanitarian, and emergency response needs. 
+				</p>
+				<p>
+				Based in Denmark, we have been at the forefront of water purification technology for over 20 years, delivering clean, safe drinking water anywhere in the world.
+        		</p>
+      		</div>
 
-        <p>
-			At MuchMoreWater, we are dedicated to providing life-saving, mobile water purification systems for military, humanitarian, and emergency response needs. 
-		</p>
-		<p>
-			Based in Denmark, we have been at the forefront of water purification technology for over 20 years, delivering clean, safe drinking water anywhere in the world.
-        </p>
-      </div>
+      		<div class="who-buttons">
+       			<a href="/products">Products <span>›</span></a>
+        		<a href="/solutions">Water solutions <span>›</span></a>
+       			 <a href="/references">References <span>›</span></a>
+      		</div>
 
-      <div class="who-buttons">
-        <a href="/products">Products <span>›</span></a>
-        <a href="/solutions">Water solutions <span>›</span></a>
-        <a href="/references">References <span>›</span></a>
-      </div>
-
-    </section>
+   		 </section>
 
 
     <!-- SOLUTIONS -->
-    <section class="solutions-section">
+         <section class="solutions-section">
+			<div class="solutions-img">
 
-      <img
-        src="/public/images/solutions.jpg"
-        alt="Water purification in action"
-      />
+      			<img
+       			 src="/public/images/bluebox.webp"
+      			/>
+				<p>
+					Youtube link:
+				</p>
+			</div>
 
-      <div class="solutions-text">
-        <h2>Watch our solutions in action</h2>
+     		<div class="solutions-text">
+        		<h2>Watch our solutions in action</h2>
 
-        <p>
-          Learn more about our solutions and how we
-          provide clean drinking water in challenging
-          environments.
-        </p>
-      </div>
+        		<p>
+				Learn more about our solutions and how we
+				provide clean drinking water in challenging
+          		environments, on our youtube channel.
+				We show everything from our mobile water purification systems to advanced filtration technologies, and the importance of clean water in crisis situations.
+        		</p>
+      		</div>
 
-    </section>
+    	 </section>
 
 
     <!-- TRUST -->
-    <section class="trust-section">
+    	<section class="trust-section">
 
       <h2>Trusted worldwide in crisis and conflict</h2>
 
@@ -72,6 +79,13 @@ import globalStyles from '../styles/global.css';
 
 <style>
 
+/* HERO SECTION */
+
+.hero-content img{
+	  width: 100%;
+	  height: auto;
+}
+
 	/* WHO ARE WE */
 
 .who-section {
@@ -81,10 +95,6 @@ import globalStyles from '../styles/global.css';
 
 .who-text h2 {
   margin-bottom: 12px;
-}
-
-.who-text p {
-  line-height: 1.5;
 }
 
 .who-buttons {
@@ -111,6 +121,12 @@ import globalStyles from '../styles/global.css';
 
 /* SOLUTIONS */
 
+.solutions-img img {
+  width: 100%;
+  height: auto;
+  margin:auto;
+}
+
 .solutions-section {
   padding: 25px 20px;
   background: #FFFFFF;
@@ -128,11 +144,6 @@ import globalStyles from '../styles/global.css';
   margin-bottom: 12px;
 }
 
-.solutions-text p {
-  font-size: 12px;
-  line-height: 1.5;
-}
-
 
 /* TRUST */
 
@@ -144,12 +155,6 @@ import globalStyles from '../styles/global.css';
 .trust-section h2 {
   margin-bottom: 15px;
 }
-
-.trust-section p {
-  font-size: 12px;
-  line-height: 1.5;
-}
-
 
 /* FOOTER */
 
@@ -177,23 +182,13 @@ import globalStyles from '../styles/global.css';
 
   .hero {
     min-height: 280px;
-    padding: 20px 5%;
+    /* padding: 20px 5%; */
   }
 
-  .navigation img {
-    width: 180px;
+  .hero-content img {
+	width: 100%;
+	height: auto;
   }
-
-  .hero-content h1 {
-    font-size: 48px;
-  }
-
-  .qr-code {
-    width: 65px;
-    right: 5%;
-    bottom: 50px;
-  }
-
 
   .who-section {
     display: grid;
@@ -201,6 +196,8 @@ import globalStyles from '../styles/global.css';
     align-items: center;
     gap: 40px;
     padding: 30px 5%;
+	padding-top: 60px;
+	padding-bottom: 60px;
   }
 
   .who-buttons {
@@ -226,6 +223,8 @@ import globalStyles from '../styles/global.css';
 
   .trust-section {
     padding: 35px 5%;
+	padding-top: 60px;
+	padding-bottom: 60px;
   }
 
 
