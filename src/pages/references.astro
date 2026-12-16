@@ -173,8 +173,8 @@ const sections = [
 ---
 
 <Layout>
+  <Header />
   <main class="references-page">
-    <!-- INTRODUCTION -->
     <section class="intro">
       <h1>Trusted worldwide: BlueBox deployments in over 40 countries</h1>
       <p>
@@ -216,13 +216,11 @@ const sections = [
       </section>
     ))}
   </main>
+
+  <Footer />
 </Layout>
 
 <style>
-  /* =========================
-        GENERAL
-     ========================= */
-
   .references-page {
     width: 100%;
     overflow: hidden;
@@ -236,10 +234,6 @@ const sections = [
   .references-page * {
     box-sizing: border-box;
   }
-
-  /* =========================
-        INTRODUCTION
-     ========================= */
 
   .intro {
     max-width: 1000px;
@@ -263,10 +257,6 @@ const sections = [
     line-height: 1.7;
   }
 
-  /* =========================
-        PROJECT SECTIONS
-     ========================= */
-
   .project-section {
     width: 100%;
     max-width: 1400px;
@@ -287,10 +277,6 @@ const sections = [
     font-weight: 700;
     margin: 0;
   }
-
-  /* =========================
-        CAROUSEL CONTROLS
-     ========================= */
 
   .carousel-controls {
     display: flex;
@@ -322,10 +308,6 @@ const sections = [
     outline-offset: 3px;
   }
 
-  /* =========================
-        CAROUSEL TRACK
-     ========================= */
-
   .carousel-track {
     display: flex;
     gap: 20px;
@@ -350,10 +332,6 @@ const sections = [
     cursor: grabbing;
   }
 
-  /* =========================
-        CARDS
-     ========================= */
-
   .project-card {
     flex: 0 0 38%;
     min-width: 0;
@@ -365,8 +343,6 @@ const sections = [
     scroll-snap-align: start;
     scroll-snap-stop: normal;
   }
-
-  /* IMAGE */
 
   .card-image {
     width: 100%;
@@ -390,8 +366,6 @@ const sections = [
     display: block;
   }
 
-  /* TEXT */
-
   .card-content {
     padding: 18px 16px 25px;
     min-height: 130px;
@@ -411,10 +385,6 @@ const sections = [
     margin: 0;
   }
 
-  /* =========================
-        TABLET
-     ========================= */
-
   @media (max-width: 900px) {
     .project-card {
       flex-basis: 45%;
@@ -425,10 +395,6 @@ const sections = [
       padding-right: 24px;
     }
   }
-
-  /* =========================
-        MOBILE
-     ========================= */
 
   @media (max-width: 600px) {
     .references-page {
@@ -503,10 +469,6 @@ const sections = [
       line-height: 1.45;
     }
   }
-
-  /* =========================
-        REDUCED MOTION
-     ========================= */
 
   @media (prefers-reduced-motion: reduce) {
     .carousel-track {
