@@ -2,10 +2,65 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import Pcard from '../components/Pcard.astro';
+import gloalStyles from '../styles/global.css';
+
+import { createClient } from '@supabase/supabase-js';
+
+// Opsætning af Supabase
+const supabaseUrl = 'https://xtokbbjalzkmmcsnialz.supabase.co';
+const supabaseKey = 'sb_publishable_i8ONFlKXG28rDG-UvyGSvA_7BrG5rxA';
+const supabase = createClient(supabaseUrl, supabaseKey);
+
+// Hent data fra tabellen products
+const { data: products, error } = await supabase
+  .from('products')
+  .select('*')
+  .order('id', { ascending: true });
+
+console.log("produkter:", products);
+console.log("Fejl:", error);
+
+// Undersøg om data bliver hentet
+console.log(products);
+
+if (error) {
+  console.error('Fejl ved hentning af data:', error);
+}
 ---
 
 <Layout>
-	<Header />
-	<index />
-	<Footer />
+  <Header />
+
+  <main>
+    <h1>Supabase test</h1>
+    <h2>Product List</h2>
+
+    <section class="product-grid">
+      {products && products.length > 0 ? (
+        products.map((product) => <Pcard product={product} />)
+      ) : (
+        <p>Ingen produkter fundet eller fejl i forbindelsen.</p>
+      )}
+    </section>
+  </main>
+
+  <Footer />
 </Layout>
+
+<style>
+  /* Mobilversion */
+  .product-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 1rem;
+  }
+
+  /* Desktopversion */
+  @media (min-width: 768px) {
+    .product-grid {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+</style>
