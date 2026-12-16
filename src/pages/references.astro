@@ -10,62 +10,62 @@ const sections = [
     id: "emergency",
     cards: [
       {
-        image: "",
+        image: "/images/afghanistan.webp",
         title: "Afghanistan (2013)",
         description: "Water supply for field hospital in Kabul (Danish Emergency Management Agency)",
       },
       {
-        image: "",
+        image: "/images/chad.webp",
         title: "Chad, D.R.",
         description: "Solar-powered water supply for hospitals, trailer mounted (UN, WHO)",
       },
       {
-        image: "",
+        image: "/images/somalia.webp",
         title: "Estonia",
         description: "Capacity building for fast response (Estonian Rescue Board)",
       },
       {
-        image: "",
+        image: "/images/haiti.webp",
         title: "Haiti",
         description: "Water purification for UN camp (Danish Emergency Management Agency)",
       },
       {
-        image: "",
+        image: "/images/india.webp",
         title: "India",
         description: "Emergency water supply after earthquake in Kashmir (Danish Emergency Management Agency)",
       },
       {
-        image: "",
+        image: "/images/indonesia.webp",
         title: "Indonesia",
         description: "Water supply for tsunami-affected areas, Banda Aceh (PT Bintang Inti Baya)",
       },
       {
-        image: "",
+        image: "/images/iran.webp",
         title: "Iran",
         description: "Earthquake relief mission in Bam (UNICEF, UN)",
       },
       {
-        image: "",
+        image: "/images/nigeria.webp",
         title: "Nigeria",
         description: "Solar-powered mobile units for hospitals and clinics (UN, UNICEF)",
       },
       {
-        image: "",
+        image: "/images/pakistan.webp",
         title: "Pakistan",
         description: "Village water supply during flooding (Danish Emergency Management Agency)",
       },
       {
-        image: "",
+        image: "/images/sierra_leone.webp",
         title: "Sierra Leone",
         description: "Mobile water system in refugee camp for Ebola response (DFID UK, DEMA DK, DSB Norway)",
       },
       {
-        image: "",
+        image: "/images/uganda.webp	",
         title: "Uganda",
         description: "Mobile water supply for Ebola response (Ukraine relief organisation)",
       },
       {
-        image: "",
+        image: "/images/ukraine.webp",
         title: "Ukraine",
         description: "Emergency water supply in Mykolayiv and hospitals during conflict (Red Cross, Danish and German governments)",
       },
@@ -77,42 +77,42 @@ const sections = [
     id: "defence",
     cards: [
       {
-        image: "",
+        image: "/images/brazil_defence.webp",
         title: "Brazil",
         description: "Mobile water units for border patrol (Brazilian Armed Forces)",
       },
       {
-        image: "",
+        image: "/images/finland.webp",
         title: "Finland",
         description: "Mobile units for rapid deployment (Finnish Emergency Agency)",
       },
       {
-        image: "",
+        image: "/images/mozambique.webp",
         title: "Mozambique",
         description: "Fresh and saline water purification systems (Mozambique Army)",
       },
       {
-        image: "",
+        image: "/images/NATO.webp",
         title: "NATO",
         description: "Capacity building for short response time (NATO)",
       },
       {
-        image: "",
+        image: "/images/netherlands.webp",
         title: "Netherlands",
         description: "Camp water supply (Ministry of Defence)",
       },
       {
-        image: "",
+        image: "/images/sweden.webp",
         title: "Sweden",
         description: "Fast deployment and high-capacity units (Swedish Armed Forces)",
       },
       {
-        image: "",
+        image: "/images/UK.webp",
         title: "UK",
         description: "Rapid-response capability (UK Armed Forces)",
       },
       {
-        image: "",
+        image: "/images/uruguay.webp",
         title: "Uruguay",
         description: "Capacity building for fast deployment (Uruguayan Armed Forces)",
       },
@@ -123,47 +123,47 @@ const sections = [
     id: "humanitarian",
     cards: [
       {
-        image: "",
+        image: "/images/bangladesh.webp",
         title: "Bangladesh",
         description: "Permanent water supply for textile factory in Dhaka (Foreign Ministry of Denmark, OEKO-TEX)",
       },
       {
-        image: "",
+        image: "/images/brazil_human.webp",
         title: "Brazil",
         description: "Permanent supply to 10 schools in the Amazon (Danida, Foreign Ministry of Denmark)",
       },
       {
-        image: "",
+        image: "/images/cameroon.webp",
         title: "Cameroon",
         description: "Installation in remote village (Water & Welfare Equipment Cameroon Ltd.)",
       },
       {
-        image: "",
+        image: "/images/sierra_leone.webp",
         title: "Central African Republic",
         description: "Emergency relief deployment (DEMA – Danish Emergency Management Agency)",
       },
       {
-        image: "",
+        image: "/images/china.webp",
         title: "China",
         description: "Mobile water purification for private company (Fastway Technology (Hong Kong) Ltd.)",
       },
       {
-        image: "",
+        image: "/images/denmark.webp",
         title: "Denmark",
         description: "Mobile water supply for rapid relief camps (Danish Emergency Management Agency)",
       },
       {
-        image: "",
+        image: "/images/gaza.webp",
         title: "Gaza",
         description: "Water supply for field hospital (Red Cross)",
       },
       {
-        image: "",
+        image: "/images/somalia.webp",
         title: "Somalia",
         description: "Water supply in urban area (UN)",
       },
       {
-        image: "",
+        image: "/images/vietnam.webp",
         title: "Vietnam",
         description: "Permanent supply for health clinic in Vi Thui village (Center for Rural Water Supply and Sanitation)",
       },
@@ -196,10 +196,6 @@ const sections = [
             <button class="carousel-arrow" data-next={section.id} aria-label={`Next ${section.title} projects`}>
               &#8594;
             </button>
-
-            <button class="carousel-pause" data-pause={section.id} aria-label="Pause automatic scrolling" aria-pressed="false">
-              Pause
-            </button>
           </div>
         </div>
 
@@ -224,8 +220,8 @@ const sections = [
 
 <style>
   /* =========================
-       GENERAL
-    ========================= */
+        GENERAL
+     ========================= */
 
   .references-page {
     width: 100%;
@@ -242,8 +238,8 @@ const sections = [
   }
 
   /* =========================
-       INTRODUCTION
-    ========================= */
+        INTRODUCTION
+     ========================= */
 
   .intro {
     max-width: 1000px;
@@ -268,8 +264,8 @@ const sections = [
   }
 
   /* =========================
-       PROJECT SECTIONS
-    ========================= */
+        PROJECT SECTIONS
+     ========================= */
 
   .project-section {
     width: 100%;
@@ -293,8 +289,8 @@ const sections = [
   }
 
   /* =========================
-       CAROUSEL CONTROLS
-    ========================= */
+        CAROUSEL CONTROLS
+     ========================= */
 
   .carousel-controls {
     display: flex;
@@ -327,8 +323,8 @@ const sections = [
   }
 
   /* =========================
-       CAROUSEL TRACK
-    ========================= */
+        CAROUSEL TRACK
+     ========================= */
 
   .carousel-track {
     display: flex;
@@ -355,15 +351,15 @@ const sections = [
   }
 
   /* =========================
-       CARDS
-    ========================= */
+        CARDS
+     ========================= */
 
   .project-card {
     flex: 0 0 38%;
     min-width: 0;
 
     background: #4c83b8;
-    border-radius: 0 0 28px 28px;
+    border-radius: 28px;
     overflow: hidden;
 
     scroll-snap-align: start;
@@ -380,6 +376,7 @@ const sections = [
     display: flex;
     justify-content: center;
     align-items: center;
+    border-radius: 28px;
 
     overflow: hidden;
     color: #526d7c;
@@ -415,8 +412,8 @@ const sections = [
   }
 
   /* =========================
-       TABLET
-    ========================= */
+        TABLET
+     ========================= */
 
   @media (max-width: 900px) {
     .project-card {
@@ -430,8 +427,8 @@ const sections = [
   }
 
   /* =========================
-       MOBILE
-    ========================= */
+        MOBILE
+     ========================= */
 
   @media (max-width: 600px) {
     .references-page {
@@ -508,8 +505,8 @@ const sections = [
   }
 
   /* =========================
-       REDUCED MOTION
-    ========================= */
+        REDUCED MOTION
+     ========================= */
 
   @media (prefers-reduced-motion: reduce) {
     .carousel-track {
@@ -517,3 +514,38 @@ const sections = [
     }
   }
 </style>
+
+<script>
+  const carousels = document.querySelectorAll<HTMLElement>(".carousel-track");
+
+  carousels.forEach((track) => {
+    const id = track.dataset.carousel;
+
+    const nextButton = document.querySelector(`[data-next="${id}"]`);
+    const prevButton = document.querySelector(`[data-prev="${id}"]`);
+
+    function getStep() {
+      const card = track.querySelector(".project-card");
+
+      if (!card) return 0;
+
+      const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+
+      return card.getBoundingClientRect().width + gap;
+    }
+
+    nextButton?.addEventListener("click", () => {
+      track.scrollBy({
+        left: getStep(),
+        behavior: "smooth",
+      });
+    });
+
+    prevButton?.addEventListener("click", () => {
+      track.scrollBy({
+        left: -getStep(),
+        behavior: "smooth",
+      });
+    });
+  });
+</script>
