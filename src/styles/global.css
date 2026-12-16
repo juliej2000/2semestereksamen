@@ -13,3 +13,61 @@ body {
 h1, h2, h3 {
   font-family: "Montserrat", sans-serif;
 }
+
+main{
+	color: #102B3F;
+}
+
+main h1{
+  font-weight: bold;
+  font-size: 20px;
+}
+
+main h2{
+  font-weight: bold;
+  font-size: 20px;
+}
+
+main p {
+  font-weight: medium;
+  font-size: 12px;
+}
+
+main a {
+  font-weight: bolder;
+  font-size: 12px;
+}
+
+footer h2 {
+  font-weight: medium;
+  font-size: 18px;
+}
+
+footer p {
+  font-weight: regular;
+  font-size: 12px;
+}
+
+footer a {
+  font-weight: regular;
+  font-size: 12px;
+}
+
+@media (min-width: 768px) {
+  main h1{
+    font-size: 30px;
+  }
+
+  main h2{
+    font-size: 30px;
+  }
+
+  main p {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  main a {
+    font-size: 16px;
+  }
+}

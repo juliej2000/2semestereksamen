@@ -2,10 +2,230 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import globalStyles from '../styles/global.css';
 ---
 
 <Layout>
 	<Header />
-	<index />
+	<main>
+		<section class="hero">
+			<div class="hero-content">
+				<img src="/images/reklamepåstrand.webp" alt="Much More Water hero sektion">
+			</div>
+		</section>
+		<!-- WHO ARE WE -->
+    	<section class="who-section">
+
+      		<div class="who-text">
+        		<h1>Who are we?</h1>
+
+        		<p>
+				At MuchMoreWater, we are dedicated to providing life-saving, mobile water purification systems for military, humanitarian, and emergency response needs. 
+				</p>
+				<p>
+				Based in Denmark, we have been at the forefront of water purification technology for over 20 years, delivering clean, safe drinking water anywhere in the world.
+        		</p>
+      		</div>
+
+      		<div class="who-buttons">
+       			<a href="/products">Products <span>›</span></a>
+        		<a href="/solutions">Water solutions <span>›</span></a>
+       			 <a href="/references">References <span>›</span></a>
+      		</div>
+
+   		 </section>
+
+
+    <!-- SOLUTIONS -->
+         <section class="solutions-section">
+			<div class="solutions-img">
+
+      			<img
+       			 src="/images/bluebox.webp"
+      			/>
+				<p>
+					Youtube link:
+				</p>
+			</div>
+
+     		<div class="solutions-text">
+        		<h2>Watch our solutions in action</h2>
+
+        		<p>
+				Learn more about our solutions and how we
+				provide clean drinking water in challenging
+          		environments, on our youtube channel.
+				We show everything from our mobile water purification systems to advanced filtration technologies, and the importance of clean water in crisis situations.
+        		</p>
+      		</div>
+
+    	 </section>
+
+
+    <!-- TRUST -->
+    	<section class="trust-section">
+
+      <h2>Trusted worldwide in crisis and conflict</h2>
+
+      <p>
+        We are a trusted partner for military operations, humanitarian missions, and emergency response – with deployments in over 40 countries across all continents. From Haiti to Gaza, Finland to Mozambique, BlueBox units support frontline teams with safe drinking water in disaster zones, conflict areas, and remote environments. Proven to perform when it matters most.
+      </p>
+
+    </section>
+
+  </main>
 	<Footer />
 </Layout>
+
+<style>
+  /* MOBILVERSION */
+
+  main {
+    background-color: #ffffff;
+  }
+
+  /* HERO */
+
+  .hero {
+    margin: 0;
+    padding: 0;
+  }
+
+  .hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  /* WHO ARE WE */
+
+  .who-section {
+    background-color: #C4DDE5;
+    padding: 25px 20px;
+  }
+
+  .who-text h1 {
+    margin: 0 0 15px;
+  }
+
+  .who-text p {
+    margin: 0 0 15px;
+    line-height: 1.5;
+  }
+
+  .who-text p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* KNAPPER */
+
+  .who-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px auto 0;
+    width: 100%;
+    max-width: 250px;
+  }
+
+  .who-buttons a {
+    background-color: #007FBA;
+    color: white;
+    text-decoration: none;
+    padding: 12px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+  }
+
+  .who-buttons a:hover {
+    background-color: #102B3F;
+  }
+
+  /* SOLUTIONS */
+
+  .solutions-section {
+    padding: 25px 20px;
+    background-color: #ffffff;
+  }
+
+  .solutions-section img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .solutions-text {
+    margin-top: 20px;
+  }
+
+  .solutions-text h2 {
+    margin: 0 0 15px;
+  }
+
+  .solutions-text p {
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  /* TRUST */
+
+  .trust-section {
+    background-color: #C4DDE5;
+    padding: 30px 20px;
+  }
+
+  .trust-section h2 {
+    margin: 0 0 15px;
+  }
+
+  .trust-section p {
+    margin: 0;
+    line-height: 1.5;
+  }
+
+
+  /* DESKTOPVERSION */
+
+  @media (min-width: 768px) {
+
+    /* WHO ARE WE */
+
+    .who-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 40px;
+      padding: 40px 5%;
+    }
+
+    .who-buttons {
+      margin: 0;
+      max-width: 300px;
+      justify-self: center;
+    }
+
+    /* SOLUTIONS */
+
+    .solutions-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 40px;
+      padding: 40px 5%;
+    }
+
+    .solutions-text {
+      margin: 0;
+    }
+
+    /* TRUST */
+
+    .trust-section {
+      padding: 40px 5%;
+    }
+
+  }
+</style>

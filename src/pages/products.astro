@@ -2,10 +2,174 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import Pcard from '../components/Pcard.astro';
+import gloalStyles from '../styles/global.css';
+
+import { createClient } from '@supabase/supabase-js';
+
+// Opsætning af Supabase
+const supabaseUrl = 'https://xtokbbjalzkmmcsnialz.supabase.co';
+const supabaseKey = 'sb_publishable_i8ONFlKXG28rDG-UvyGSvA_7BrG5rxA';
+const supabase = createClient(supabaseUrl, supabaseKey);
+
+// Hent data fra tabellen products
+const { data: products, error } = await supabase
+  .from('products')
+  .select('*')
+  .order('id', { ascending: true });
+
+console.log("produkter:", products);
+console.log("Fejl:", error);
+
+// Undersøg om data bliver hentet
+console.log(products);
+
+if (error) {
+  console.error('Fejl ved hentning af data:', error);
+}
 ---
 
 <Layout>
-	<Header />
-	<index />
-	<Footer />
+  <Header />
+
+  <main>
+    <section class="hero">
+			<div class="hero-content">
+				<img src="/public/images/reklamepåstrand.webp" alt="Much More Water hero sektion">
+			</div>
+		</section>
+
+		<!-- banner -->
+    <section class="banner">
+
+      	<div class="banner_text">
+        	<h1>Safe water. Anytime. Anywhere.</h1>
+      	</div>
+    </section>
+    <section class="text">
+      <h2>Mobile water purification solutions</h2>
+      <p>MuchMoreWater’s BlueBox offers scalable mobile water purification solutions. Available in compact units for first responders and larger container-based systems for military and humanitarian operations, BlueBox is built for mobility, ease of use, and rapid deployment.</p>
+      <p>Our mid-sized BlueBox is the most widely deployed solution and is modular, allowing multiple units to be connected for increased capacity. <br>Providing safe drinking water Anytime. Anywhere.</p>
+    </section>
+      
+    <section class="indhold">
+        <section class="product-grid">
+          {products && products.length > 0 ? (
+           products.map((product) => <Pcard product={product} />)
+          ) : (
+          <p>Ingen produkter fundet eller fejl i forbindelsen.</p>
+          )}
+        </section>
+        <section class="infografik">
+			<div class="infografik-content">
+				<img src="/public/images/reklamepåstrand.webp" alt="Much More Water hero sektion">
+			</div>
+		</section>
+    </section>
+  </main>
+
+  <Footer />
 </Layout>
+
+
+<style>
+  /* MOBILVERSION */
+
+  main {
+    background-color: #ffffff;
+  }
+
+  /* Hero */
+
+  .hero-content img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  /* Banner */
+
+  .banner_text {
+    text-align: center;
+    padding: 20px;
+    background-color: #102B3F;
+    color: white;
+  }
+
+  .banner_text h1 {
+    margin: 0;
+  }
+
+  /* Tekstsektion */
+
+  .text {
+    background-color: #C4DDE5;
+    padding: 20px;
+  }
+
+  .text h2 {
+    margin: 0 0 20px;
+    padding: 0;
+  }
+
+  .text p {
+    margin: 0 0 15px;
+    padding: 0;
+    line-height: 1.5;
+  }
+
+  .text p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Indhold */
+
+  .indhold {
+    margin: 20px;
+    background-color: #ffffff;
+  }
+
+  /* Produktkort */
+
+  .product-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+  }
+
+  /* Infografik */
+
+  .infografik {
+    margin-top: 20px;
+  }
+
+  .infografik img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  /* DESKTOPVERSION */
+
+  @media (min-width: 768px) {
+
+    .indhold {
+      margin: 40px 5%;
+    }
+
+    .product-grid {
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .text {
+      padding: 30px 5%;
+    }
+
+    .infografik {
+      margin-top: 40px;
+    }
+  }
+</style>

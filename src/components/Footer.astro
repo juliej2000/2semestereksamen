@@ -4,22 +4,20 @@
 
     <!-- Logo og sociale medier -->
     <div class="footer-brand">
-      <img
-        src="/public/images/-----"
-        alt="Much More Water logo"
-        class="footer-logo"
-      />
+      <img src="/public/images/logo.webp" alt="MuchMoreWater logo" class="footer-logo" />
 
       <div class="social-links">
 
         <a href="https://www.linkedin.com/company/muchmorewater/?originalSubdomain=dk"
           aria-label="LinkedIn">
-          <span><!-- mangler icon --></span>
+        <img src="/public/images/linkedin.webp" alt="LinkedIn logo" class="social-logo" />  
+          
         </a>
+        
 
         <a href="#"
           aria-label="YouTube">
-          <span><!-- mangler icon --></span>
+          <img src="/public/images/youyube.webp" alt="YouTube logo" class="social-logo" />
         </a>
 
       </div>
@@ -150,6 +148,13 @@
   border-radius: 2px;
 }
 
+.social-logo {
+  background-color: #ffffff;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 /* LINJER */
 
 .footer-divider {
@@ -166,8 +171,7 @@
 }
 
 .footer h2 {
-  font-size: 18px;
-  font-weight: 600;
+  /* font-size: 18px; */
   margin: 0 0 12px;
 }
 
@@ -179,7 +183,6 @@
 
 .footer-undertitel p {
   color: #FFFFFF;
-  font-size: 15px;
   line-height: 1.4;
   margin: 0;
 }
@@ -194,7 +197,6 @@
 
 .contact-info p {
   color: #FFFFFF;
-  font-size: 15px;
   line-height: 1.4;
   margin: 0;
 }
@@ -220,7 +222,6 @@
 .footer-bottom p,
 .footer-bottom a {
   color: #FFFFFF;
-  font-size: 14px;
   margin: 0;
 }
 
@@ -246,13 +247,12 @@
   }
 
   .footer-logo {
-    width: 65px;
+    width: 100px;
   }
 
   .social-links a {
     width: 22px;
     height: 21px;
-    font-size: 14px;
   }
 
   /* TRE KOLONNER */
@@ -265,13 +265,11 @@
   }
 
   .footer h2 {
-    font-size: 15px;
     margin-bottom: 12px;
   }
 
   .footer-undertitel p,
   .contact-info p {
-    font-size: 13px;
     line-height: 1.35;
   }
 
@@ -292,10 +290,10 @@
     padding: 0 15px;
   }
 
-  .footer-bottom p,
+  /* .footer-bottom p,
   .footer-bottom a {
     font-size: 13px;
-  }
+  } */
 
 }
 
@@ -316,14 +314,14 @@
     padding: 15px;
   }
 
-  .footer h2 {
+  /* .footer h2 {
     font-size: 15px;
-  }
+  } */
 
-  .footer-undertitel p,
+  /* .footer-undertitel p,
   .contact-info p {
     font-size: 13px;
-  }
+  } */
 
   .footer-bottom {
     grid-template-columns: 1.2fr 1fr 0.6fr;

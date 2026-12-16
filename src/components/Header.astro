@@ -2,11 +2,8 @@
 <header class="header">
 
   <!-- Logo -->
-   <!-- Bare en placeholder for billedet der kommer ind -->
   <a href="/" class="logo">
-    <span>MUCH</span>
-    <span>MORE</span>
-    <span>WATER</span>
+    <img src="/public/images/logo.webp" alt="MuchMoreWater logo" />
   </a>
 
   <!-- Burgerknap -->
@@ -46,11 +43,16 @@
 
 /* Logo */
 
+.logo img {
+  width: 80px;
+  height: auto;
+  display: block;
+}
 
 /* Burger */
 .burger {
-  width: 50px;
-  height: 40px;
+  width: 30px;
+  height: 30px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -63,7 +65,7 @@
 
 .burger span {
   width: 100%;
-  height: 3px;
+  height: 2px;
   background-color: white;
   transition: 0.3s;
 }

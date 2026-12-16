@@ -1,0 +1,44 @@
+---
+const { product } = Astro.props;
+
+const links = {
+  1: "/bluebox",
+  2: "/30-200",
+  3: "/2000-10000",
+  4: "/desalination",
+  5: "/power",
+  6: "/reverse-osmosis",
+  7: "/storage",
+  8: "/ultrafiltration"
+};
+---
+
+<article class="product-card">
+
+  <a href={links[product.id]}>
+    <img src={product.image_url} alt={product.titel} />
+  </a>
+
+  <h2>{product.titel}</h2>
+
+</article>
+
+<style>
+  .product-card {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    background-color: #f5f5f5;
+  }
+
+  .product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    cursor: pointer;
+  }
+
+  .product-card h2 {
+    font-size: 1.2rem;
+  }
+</style>
