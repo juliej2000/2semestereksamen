@@ -10,7 +10,7 @@ import globalStyles from '../styles/global.css';
 	<main>
 		<section class="hero">
 			<div class="hero-content">
-				<img src="/public/images/reklamepåstrand.webp" alt="Much More Water hero sektion">
+				<img src="/images/reklamepåstrand.webp" alt="Much More Water hero sektion">
 			</div>
 		</section>
 		<!-- WHO ARE WE -->
@@ -41,7 +41,7 @@ import globalStyles from '../styles/global.css';
 			<div class="solutions-img">
 
       			<img
-       			 src="/public/images/bluebox.webp"
+       			 src="/images/bluebox.webp"
       			/>
 				<p>
 					Youtube link:
@@ -78,166 +78,148 @@ import globalStyles from '../styles/global.css';
 </Layout>
 
 <style>
+  /* MOBILVERSION */
 
-/* HERO SECTION */
+  main {
+    background-color: #ffffff;
+  }
 
-.hero-content img{
-	  width: 100%;
-	  height: auto;
-}
-
-	/* WHO ARE WE */
-
-.who-section {
-  background: #C4DDE5;
-  padding: 25px 20px;
-}
-
-.who-text h2 {
-  margin-bottom: 12px;
-}
-
-.who-buttons {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  margin-top: 20px;
-
-  max-width: 200px;
-  padding-left: 120px;
-}
-
-.who-buttons a {
-  background: #007FBA;
-  color: white;
-  text-decoration: none;
-  padding: 10px;
-  display: flex;
-  justify-content: space-between;
-
-  border-radius: 5px;
-}
-
-
-/* SOLUTIONS */
-
-.solutions-img img {
-  width: 100%;
-  height: auto;
-  margin:auto;
-}
-
-.solutions-section {
-  padding: 25px 20px;
-  background: #FFFFFF;
-}
-
-.solutions-section img {
-  width: 100%;
-}
-
-.solutions-text {
-  margin-top: 20px;
-}
-
-.solutions-text h2 {
-  margin-bottom: 12px;
-}
-
-
-/* TRUST */
-
-.trust-section {
-  background: #C4DDE5;
-  padding: 30px 20px;
-}
-
-.trust-section h2 {
-  margin-bottom: 15px;
-}
-
-/* FOOTER */
-
-.footer {
-  padding: 25px 15px;
-}
-
-.partner-logos {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 15px;
-  align-items: center;
-}
-
-.partner-logos img {
-  width: 100%;
-  height: 35px;
-  object-fit: contain;
-}
-
-
-/* DESKTOP */
-
-@media (min-width: 768px) {
+  /* HERO */
 
   .hero {
-    min-height: 280px;
-    /* padding: 20px 5%; */
+    margin: 0;
+    padding: 0;
   }
 
-  .hero-content img {
-	width: 100%;
-	height: auto;
-  }
+  /* WHO ARE WE */
 
   .who-section {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 40px;
-    padding: 30px 5%;
-	padding-top: 60px;
-	padding-bottom: 60px;
+    background-color: #C4DDE5;
+    padding: 25px 20px;
   }
+
+  .who-text h1 {
+    margin: 0 0 15px;
+  }
+
+  .who-text p {
+    margin: 0 0 15px;
+    line-height: 1.5;
+  }
+
+  .who-text p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* KNAPPER */
 
   .who-buttons {
-    margin-top: 0;
-	max-width: 300px;
-
-	padding-left: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px auto 0;
+    width: 100%;
+    max-width: 250px;
   }
 
+  .who-buttons a {
+    background-color: #007FBA;
+    color: white;
+    text-decoration: none;
+    padding: 12px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+  }
+
+  .who-buttons a:hover {
+    background-color: #102B3F;
+  }
+
+  /* SOLUTIONS */
 
   .solutions-section {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 40px;
-    padding: 30px 5%;
+    padding: 25px 20px;
+    background-color: #ffffff;
+  }
+
+  .solutions-section img {
+    display: block;
+    width: 100%;
+    height: auto;
   }
 
   .solutions-text {
-    margin-top: 0;
+    margin-top: 20px;
   }
 
+  .solutions-text h2 {
+    margin: 0 0 15px;
+  }
+
+  .solutions-text p {
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  /* TRUST */
 
   .trust-section {
-    padding: 35px 5%;
-	padding-top: 60px;
-	padding-bottom: 60px;
+    background-color: #C4DDE5;
+    padding: 30px 20px;
+  }
+
+  .trust-section h2 {
+    margin: 0 0 15px;
+  }
+
+  .trust-section p {
+    margin: 0;
+    line-height: 1.5;
   }
 
 
-  .partner-logos {
-    display: flex;
-    justify-content: space-between;
-    gap: 30px;
-  }
+  /* DESKTOPVERSION */
 
-  .partner-logos img {
-    max-width: 100px;
-    height: 45px;
-  }
+  @media (min-width: 768px) {
 
-}
+    /* WHO ARE WE */
+
+    .who-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 40px;
+      padding: 40px 5%;
+    }
+
+    .who-buttons {
+      margin: 0;
+      max-width: 300px;
+      justify-self: center;
+    }
+
+    /* SOLUTIONS */
+
+    .solutions-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 40px;
+      padding: 40px 5%;
+    }
+
+    .solutions-text {
+      margin: 0;
+    }
+
+    /* TRUST */
+
+    .trust-section {
+      padding: 40px 5%;
+    }
+
+  }
 </style>
