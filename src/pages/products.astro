@@ -11,11 +11,14 @@ const supabaseUrl = 'https://xtokbbjalzkmmcsnialz.supabase.co';
 const supabaseKey = 'sb_publishable_i8ONFlKXG28rDG-UvyGSvA_7BrG5rxA';
 const supabase = createClient(supabaseUrl, supabaseKey);
 
-// Hent data fra tabellen Products
+// Hent data fra tabellen products
 const { data: products, error } = await supabase
-  .from('Products')
+  .from('products')
   .select('*')
   .order('id', { ascending: true });
+
+console.log("produkter:", products);
+console.log("Fejl:", error);
 
 // Undersøg om data bliver hentet
 console.log(products);
