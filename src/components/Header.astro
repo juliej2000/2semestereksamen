@@ -2,159 +2,282 @@
 <header class="header">
 
   <!-- Logo -->
+
   <a href="/" class="logo">
     <img src="/images/logo.webp" alt="MuchMoreWater logo" />
   </a>
 
+
   <!-- Burgerknap -->
-  <button class="burger" aria-label="Åbn menu" aria-expanded="false">
+
+  <button
+    class="burger"
+    aria-label="Åbn menu"
+    aria-expanded="false"
+    aria-controls="main-nav"
+    type="button"
+  >
     <span></span>
     <span></span>
     <span></span>
   </button>
 
+
+  <!-- Navigation -->
+
+  <nav class="nav" id="main-nav">
+    <a href="/" class="home-link">Home <span>›</span></a>
+    <a href="/products">Products <span>›</span></a>
+    <a href="/technology">Technology <span>›</span></a>
+    <a href="/watersolutions">Water solutions <span>›</span></a>
+    <a href="/references">References <span>›</span></a>
+    <a href="/aboutus_contact">About us / Contact <span>›</span></a>
+  </nav>
+
 </header>
 
-<!-- Navigation -->
-<nav class="nav">
-  <a href="/">HOME <span>›</span></a>
-  <a href="/products">PRODUCTS <span>›</span></a>
-  <a href="/technology">TECHNOLOGY <span>›</span></a>
-  <a href="/watersolutions">WATER SOLUTIONS <span>›</span></a>
-  <a href="/references">REFERENCES <span>›</span></a>
-  <a href="/aboutus_contact">ABOUT US / CONTACT <span>›</span></a>
-</nav>
 
 <style>
 
-/* MOBILE FIRST */
+  /* MOBILE FIRST */
 
-/* Header */
-.header {
-  width: 100%;
-  height: 106px;
-  background-color: #102B3F;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0 20px;
-  box-sizing: border-box;
-}
+  /* HEADER */
 
-/* Logo */
-
-.logo img {
-  width: 80px;
-  height: auto;
-  display: block;
-}
-
-/* Burger */
-.burger {
-  width: 30px;
-  height: 30px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 2px 0;
-  border: none;
-  background: none;
-  cursor: pointer;
-  z-index: 10;
-}
-
-.burger span {
-  width: 100%;
-  height: 2px;
-  background-color: white;
-  transition: 0.3s;
-}
-
-/* Navigation */
-.nav {
-  display: none;
-  flex-direction: column;
-  background-color: #102B3F;
-  padding: 0 15px;
-}
-
-.nav.open {
-  display: flex;
-}
-
-/* Links */
-.nav a {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 14px 2px;
-  color: white;
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 700;
-  border-bottom: 1px solid #C4DDE5;
-}
-
-/* Pile */
-.nav a span {
-  color: #C4DDE5;
-  font-size: 22px;
-  font-weight: 300;
-}
-
-/* Hover */
-.nav a:hover {
-  color: #C4DDE5;
-}
-
-/* Tablet */
-@media (min-width: 768px) {
   .header {
-    padding: 0 30px;
+    position: relative;
+    width: 100%;
+    height: 106px;
+    background-color: #102B3F;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    box-sizing: border-box;
+    z-index: 100;
   }
+
+
+  /* LOGO */
+
+  .logo img {
+    width: 80px;
+    height: auto;
+    display: block;
+  }
+
+
+  /* BURGER */
+
+  .burger {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 2px 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+    z-index: 10;
+  }
+
+  .burger span {
+    width: 100%;
+    height: 2px;
+    background-color: white;
+    transition: 0.3s;
+  }
+
+
+  /* NAVIGATION */
 
   .nav {
-    padding: 0 30px;
+    display: none;
+    flex-direction: column;
+    background-color: #102B3F;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 0 20px;
+    box-sizing: border-box;
   }
 
-}
-
-/* DESKTOP */
-@media (min-width: 1024px) {
-  .header {
-    padding: 0 40px;
+  .nav.open {
+    display: flex;
   }
 
-  .nav {
-    padding: 0 40px;
+
+  /* LINKS */
+
+  .nav a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 2px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-bottom: 1px solid #C4DDE5;
   }
-}
+
+  .nav a:last-child {
+    border-bottom: none;
+  }
+
+
+  /* PILE */
+
+  .nav a span {
+    color: #C4DDE5;
+    font-size: 22px;
+    font-weight: 300;
+  }
+
+
+  /* HOVER */
+
+  .nav a:hover {
+    color: #C4DDE5;
+  }
+
+
+  /* TABLETVERSION */
+
+  @media (min-width: 768px) {
+
+    .header {
+      padding: 0 30px;
+    }
+
+    .nav {
+      padding: 0 30px;
+    }
+
+  }
+
+
+  /* DESKTOPVERSION */
+
+  @media (min-width: 1024px) {
+
+    .header {
+      height: 106px;
+      padding: 0 3%;
+      gap: 30px;
+    }
+
+
+    /* LOGO */
+
+    .logo {
+      flex-shrink: 0;
+    }
+
+    .logo img {
+      width: 80px;
+    }
+
+
+    /* SKJUL BURGER */
+
+    .burger {
+      display: none;
+    }
+
+
+    /* VIS NAVIGATION */
+
+    .nav,
+    .nav.open {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-evenly;
+      align-items: center;
+      position: static;
+      flex: 1;
+      width: auto;
+      padding: 0;
+      gap: 20px;
+      background-color: transparent;
+    }
+
+
+    /* NAVIGATIONSLINKS */
+
+    .nav a {
+      border-bottom: none;
+      padding: 10px 0;
+      font-size: 14px;
+      font-weight: 400;
+      text-transform: none;
+      white-space: nowrap;
+    }
+
+
+    /* SKJUL PILE */
+
+    .nav a span {
+      display: none;
+    }
+
+
+    /* SKJUL HOME */
+
+    .nav .home-link {
+      display: none;
+    }
+
+
+    /* HOVER */
+
+    .nav a:hover {
+      color: #00A9DB;
+    }
+
+  }
 
 </style>
 
+
 <script>
+
   const burger = document.querySelector(".burger");
   const nav = document.querySelector(".nav");
 
   burger?.addEventListener("click", () => {
+
     nav?.classList.toggle("open");
 
     const isOpen = nav?.classList.contains("open");
 
     burger.setAttribute("aria-expanded", String(isOpen));
+
     burger.setAttribute(
       "aria-label",
       isOpen ? "Luk menu" : "Åbn menu"
     );
+
   });
 
+
   // Luk menuen når man klikker på et link
+
   nav?.querySelectorAll("a").forEach((link) => {
+
     link.addEventListener("click", () => {
+
       nav?.classList.remove("open");
+
       burger?.setAttribute("aria-expanded", "false");
       burger?.setAttribute("aria-label", "Åbn menu");
+
     });
+
   });
+
 </script>
+
 
