@@ -6,121 +6,237 @@ import globalStyles from '../styles/global.css';
 ---
 
 <Layout>
-	<Header />
+  <Header />
 
-<main class="Water-Saloustion">
-	<section class="water-hero">
-		<img src="/public/images/Sem 2 - eksamen2.webp" alt=" Access to clean water in crisis situations">
+  <main class="Water-Saloustion">
 
- <div class="hero-banner">
+    <!-- HERO -->
+
+    <section class="water-hero">
+      <img
+        src="/images/banner.webp"
+        alt="Access to clean water in crisis situations"
+      />
+
+      <div class="hero-banner">
         Reliable Water Solutions for Emergency Response,
         Military Operations, and Humanitarian Aid
-      </div> 
-	</section>
+      </div>
+    </section>
 
-<section class="water-section">
-	<h2> Life-Saving Water Treatment: Providing Safe Drinking Water in Crisis Situations.</h2>
-<div class="water-grid">
-	<p>Our mobile water purification systems are built with top-quality components, designed to be compact, lightweight, and highly efficient in providing clean water, even in the most challenging environments.</p>
-	<img src="" alt="">
-</div>
-</section>
+    <!-- LIFE-SAVING WATER -->
 
-<section>
-	<h2>The Importance of Clean Water in Crisis: Protecting Health and Well-being</h2>
-	<div class="water-grid">
-		<p>In emergency situations, clean water becomes the first line of defence. At MuchMoreWater, we are committed to delivering clean, safe drinking water through our mobile water purification systems, offering hope and healing when it matters most.”</p>
-<img src="" alt="">
-	</div>
-</section>
+    <section class="water-section">
+      <h2>
+        Life-Saving Water Treatment: Providing Safe Drinking Water in Crisis Situations.
+      </h2>
 
+      <div class="water-grid">
+        <p>
+          Our mobile water purification systems are built with
+          top-quality components, designed to be compact, lightweight,
+          and highly efficient in providing clean water, even in the
+          most challenging environments.
+        </p>
 
-<section>
-	<h2>Mission-Critical Access to Safe Drinking Water in the Field</h2>
-	<div class="water-grid">
-		<p>In military operations, access to clean and reliable drinking water is essential for both health and performance. At MuchMoreWater, we provide trusted water treatment solutions tailored for military         personnel. Our mobile water purification systems are built with    high-quality components, ensuring  they are compact, lightweight, and highly effective in even the most challenging environments.</p>
-<img src="" alt="">
-	</div>
-</section>
+        <img
+          src="/images/feltarbejde.webp"
+          alt="Feltarbejde"
+        />
+      </div>
+    </section>
 
-<section class="water-philosophy">
+    <!-- IMPORTANCE OF CLEAN WATER -->
 
-	<h2>Our Philosophy: Reliability and Ease of Use</h2>
-	<p>MuchMoreWater's water purification systems are designed for mobility, constructed with high-quality materials from trusted brands. We ensure that the units are easy to maintain and repair, with access to spare parts worldwide. Our focus on reliability and ease of use guarantees that you can trust our systems in the field.</p>
+    <section class="water-section">
+      <h2>
+        The Importance of Clean Water in Crisis: Protecting Health and Well-being
+      </h2>
 
-</section>
+      <div class="water-grid">
+        <p>
+          In emergency situations, clean water becomes the first line
+          of defence. At MuchMoreWater, we are committed to delivering
+          clean, safe drinking water through our mobile water
+          purification systems, offering hope and healing when it
+          matters most.
+        </p>
 
-</main>
+        <img
+          src="/images/mandderdrikkervand.webp"
+          alt="Mand der drikker vand"
+        />
+      </div>
+    </section>
 
-	<index />
-	<Footer />
+    <!-- MILITARY -->
+
+    <section class="water-section">
+      <h2>
+        Mission-Critical Access to Safe Drinking Water in the Field
+      </h2>
+
+      <div class="water-grid">
+        <p>
+          In military operations, access to clean and reliable drinking
+          water is essential for both health and performance.
+          At MuchMoreWater, we provide trusted water treatment
+          solutions tailored for military personnel. Our mobile water
+          purification systems are built with high-quality components,
+          ensuring they are compact, lightweight, and highly effective
+          in even the most challenging environments.
+        </p>
+
+        <img
+          src="/images/drengmedglas.webp"
+          alt="Dreng med glas"
+        />
+      </div>
+    </section>
+
+    <!-- PHILOSOPHY -->
+
+    <section class="water-philosophy">
+      <h2>Our Philosophy: Reliability and Ease of Use</h2>
+
+      <p>
+        MuchMoreWater's water purification systems are designed for
+        mobility, constructed with high-quality materials from trusted
+        brands. We ensure that the units are easy to maintain and
+        repair, with access to spare parts worldwide. Our focus on
+        reliability and ease of use guarantees that you can trust
+        our systems in the field.
+      </p>
+    </section>
+
+  </main>
+
+  <Footer />
 </Layout>
-
 
 
 <style>
 
-.Water-Saloustion{
-	background-color: #C4DDE5;
-}
+  /* MOBILE FIRST */
 
-.water-hero{
-	position: relative;
-}
+  .Water-Saloustion {
+    background-color: #C4DDE5;
+  }
 
-.water-hero img{
-	width: 100%;
-	display: block;
-	object-fit: cover;
 
-}
-.hero-banner{
-	position: relative;
-	background-color: #00A9DB;
-	color: white;
-	text-align: center;
-	width: 90%;
-	margin: -20px auto 0;
-	padding: 12px;
-	box-sizing: border-box;
-}
+  /* HERO */
 
-.water-grid img {
-	width: 100%;
-	height: auto;
-	display: block;
-}
+  .water-hero {
+    position: relative;
+  }
 
-.water-philosophy h2 {
-	text-align: center;
-	background-color: #D8EDF5;
-	color: #007FBA;
-	width: fit-content;
-	margin-inline: auto;
-padding: 6px 10px;
-}
+  .water-hero img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+  }
 
-Desktop
-@media screen { max-width: 768px;
-	.water-grid {
-		grid-template-columns: 1fr 1fr;
-		gap: 40px;
-	}
+  .hero-banner {
+    position: relative;
+    background-color: #00A9DB;
+    color: white;
+    text-align: center;
+    width: calc(100% - 40px);
+    margin: -20px auto 0;
+    padding: 12px;
+    box-sizing: border-box;
+  }
 
-	.Water-section {
-		 margin-bottom: 48px;
-	}
 
-	.water-hero img {
+  /* WATER SECTIONS */
+
+  .water-section {
+    padding: 25px 20px;
+  }
+
+  .water-section h2 {
+    margin: 0 0 15px;
+  }
+
+  .water-section p {
+    margin: 0;
+    line-height: 1.5;
+  }
+
+
+  /* WATER GRID */
+
+  .water-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .water-grid img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+
+  /* PHILOSOPHY */
+
+  .water-philosophy {
+    padding: 25px 20px;
+  }
+
+  .water-philosophy h2 {
+    text-align: center;
+    background-color: #D8EDF5;
+    color: #007FBA;
+    width: fit-content;
+    margin: 0 auto 15px;
+    padding: 6px 10px;
+  }
+
+  .water-philosophy p {
+    margin: 0;
+    line-height: 1.5;
+  }
+
+
+  /* DESKTOPVERSION */
+
+  @media (min-width: 768px) {
+
+    /* HERO */
+
+    .water-hero img {
       max-height: 450px;
     }
 
-	.hero-banner {
-      width: 80%;
+    .hero-banner {
+      width: 90%;
     }
-}
 
 
+    /* WATER SECTIONS */
 
+    .water-section {
+      padding: 40px 5%;
+    }
+
+
+    /* WATER GRID */
+
+    .water-grid {
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 40px;
+    }
+
+
+    /* PHILOSOPHY */
+
+    .water-philosophy {
+      padding: 40px 5%;
+    }
+
+  }
 
 </style>
