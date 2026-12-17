@@ -10,7 +10,7 @@ import globalStyles from '../styles/global.css';
 	<main>
 		<section class="hero">
 			<div class="hero-content">
-				<img src="/images/mmwforside02.webp" alt="Much More Water hero sektion">
+				<img src="/images/qrkode.webp" alt="Much More Water qr kode">
 			</div>
 		</section>
 		<!-- WHO ARE WE -->
@@ -87,15 +87,21 @@ import globalStyles from '../styles/global.css';
   /* HERO */
 
   .hero {
+    position: relative;
     margin: 0;
     padding: 0;
+    aspect-ratio: 7805 / 2972;
+    background-image: url('/images/forsidebillede.webp');
+    background-size: 100% 100%;
   }
 
   .hero img {
-    display: block;
-    width: 100%;
-    height: auto;
-  }
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  width: 50px;
+  height: auto;
+}
 
   /* WHO ARE WE */
 
@@ -190,6 +196,12 @@ import globalStyles from '../styles/global.css';
   /* DESKTOPVERSION */
 
   @media (min-width: 768px) {
+
+    .hero img {
+      width: 150px;
+      bottom: 25px;
+      right: 25px;
+  }
 
     /* WHO ARE WE */
 
