@@ -1,0 +1,32 @@
+---
+const { title, image, alt } = Astro.props;
+---
+
+<details>
+  <summary>{title}</summary>
+
+  <div class="accordion-content">
+    {image && <img src={image} alt={alt} />}
+
+    <div class="accordion-text">
+      <slot />
+    </div>
+  </div>
+</details>
+
+<style>
+  .accordion-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .accordion-content img {
+    width: 100%;
+    height: auto;
+  }
+
+  .accordion-content p {
+  white-space: pre-line;
+}
+</style>
