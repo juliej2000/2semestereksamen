@@ -3,7 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Pcard from '../components/Pcard.astro';
-import gloalStyles from '../styles/global.css';
+import globalStyles from '../styles/global.css';
 
 import { createClient } from '@supabase/supabase-js';
 
@@ -35,7 +35,7 @@ if (error) {
   <main>
     <section class="hero">
 			<div class="hero-content">
-				<img src="/public/images/reklamepåstrand.webp" alt="Much More Water hero sektion">
+				<img src="/images/mangebørn.webp" alt="Mange børn der står med vandglas">
 			</div>
 		</section>
 
@@ -62,7 +62,7 @@ if (error) {
         </section>
         <section class="infografik">
 			<div class="infografik-content">
-				<img src="/public/images/reklamepåstrand.webp" alt="Much More Water hero sektion">
+				<img src="/images/infografik.webp" alt="Much More Water hero sektion">
 			</div>
 		</section>
     </section>
@@ -143,12 +143,16 @@ if (error) {
 
   .infografik {
     margin-top: 20px;
+
+    align-items: center;
+    justify-content: center;
   }
 
   .infografik img {
     display: block;
-    width: 100%;
+    max-width: 300px;
     height: auto;
+    margin: 0 auto;
   }
 
   /* DESKTOPVERSION */
