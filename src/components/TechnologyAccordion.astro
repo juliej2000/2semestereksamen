@@ -2,31 +2,133 @@
 const { title, image, alt } = Astro.props;
 ---
 
-<details>
+<details class="technology-accordion">
+
   <summary>{title}</summary>
 
-  <div class="accordion-content">
+  <div class:list={["accordion-content", { "has-image": image }]}>
+
     {image && <img src={image} alt={alt} />}
 
     <div class="accordion-text">
       <slot />
     </div>
+
   </div>
+
 </details>
 
+
 <style>
+
+  /* MOBILE FIRST */
+
+  .technology-accordion {
+    background-color: #C4DDE5;
+    margin-bottom: 15px;
+  }
+
+
+  /* ACCORDION OVERSKRIFT */
+
+  .technology-accordion summary {
+    background-color: #C4DDE5;
+    color: #102B3F;
+    padding: 12px 15px;
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    transition: background-color 0.3s ease;
+  }
+
+  .technology-accordion summary:hover {
+    background-color: #D8EDF5;
+  }
+
+
+  /* FJERN STANDARD TREKANT */
+
+  .technology-accordion summary::-webkit-details-marker {
+    display: none;
+  }
+
+
+  /* PLUS OG MINUS */
+
+  .technology-accordion summary::after {
+    content: "+";
+    font-size: 18px;
+    font-weight: bold;
+    flex-shrink: 0;
+  }
+
+  .technology-accordion[open] summary::after {
+    content: "−";
+  }
+
+
+  /* ACCORDION INDHOLD */
+
   .accordion-content {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 24px;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+    background-color: #F1F7F9;
   }
 
   .accordion-content img {
+    display: block;
     width: 100%;
     height: auto;
   }
 
-  .accordion-content p {
-  white-space: pre-line;
-}
+  .accordion-text {
+    min-width: 0;
+    line-height: 1.5;
+    color: #102B3F;
+  }
+
+  .accordion-text :global(p) {
+    margin: 0 0 15px;
+  }
+
+  .accordion-text :global(ul) {
+    padding-left: 20px;
+    margin: 15px 0;
+  }
+
+  .accordion-text :global(li) {
+    margin-bottom: 10px;
+  }
+
+
+  /* DESKTOPVERSION */
+
+  @media (min-width: 768px) {
+
+    .technology-accordion {
+      margin-bottom: 20px;
+    }
+
+    .technology-accordion summary {
+      padding: 15px 20px;
+    }
+
+    .accordion-content {
+      gap: 40px;
+      padding: 25px;
+    }
+
+    .accordion-content.has-image {
+      grid-template-columns: 1fr 1fr;
+      align-items: start;
+    }
+
+  }
+
 </style>

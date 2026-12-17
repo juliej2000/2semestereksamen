@@ -1,26 +1,153 @@
 ---
 import { Image } from "astro:assets";
-import TechImg from '../../public/images/vandfiltering.webp'
+import TechImg from '../../public/images/vandfiltering.webp';
 ---
 
+<section class="technology-intro">
 
-<section>
-    <article>
-        <p>Choosing the right water treatment technology is essential for ensuring safe drinking water in crisis situations. Whether in disaster zones or conflict areas, selecting the most effective purification method can make a difference in saving lives and maintaining health.
-            Our page is organized into three key sections, each focusing on a critical part of the water purification process:
-        </p>
+  <article>
+    <p>
+      Choosing the right water treatment technology is essential for
+      ensuring safe drinking water in crisis situations. Whether in
+      disaster zones or conflict areas, selecting the most effective
+      purification method can make a difference in saving lives and
+      maintaining health.
 
-        <ul>
-            <li><strong>Prefiltration:</strong> Learn about prefiltration technologies that remove larger particles and contaminants, ensuring optimal performance for the subsequent filtration stages.</li>
-            <li><strong>UV and RO Filtration:</strong>Explore how Ultraviolet (UV) and Reverse Osmosis (RO) systems work together to eliminate harmful microorganisms and dissolved contaminants, making water safe for consumption.</li>
-            <li><strong>Post-Treatment:</strong> Understand the vital post-treatment steps that further enhance water quality, ensuring it meets health and safety standards for drinking.</li>
-        </ul>
+      Our page is organized into three key sections, each focusing on
+      a critical part of the water purification process:
+    </p>
 
-        <p> By understanding each stage of the purification process, you can make informed decisions to turn contaminated water into a vital resource for survival, resilience, and recovery in emergency response situations.
-Learn more about our <a href="https://muchmorewater.com/products/">BlueBox mobile water purification systems</a>, which offer reliable water treatment for emergency situations.</p>
-            
+    <ul>
+      <li>
+        <strong>Prefiltration:</strong>
+        Learn about prefiltration technologies that remove larger
+        particles and contaminants, ensuring optimal performance
+        for the subsequent filtration stages.
+      </li>
 
-</article>
-<h2>Advanced water filtration technologies</h2>
-<Image src={TechImg} alt={'vandfiltrering'}/>
+      <li>
+        <strong>UV and RO Filtration:</strong>
+        Explore how Ultraviolet (UV) and Reverse Osmosis (RO)
+        systems work together to eliminate harmful microorganisms
+        and dissolved contaminants, making water safe for consumption.
+      </li>
+
+      <li>
+        <strong>Post-Treatment:</strong>
+        Understand the vital post-treatment steps that further
+        enhance water quality, ensuring it meets health and safety
+        standards for drinking.
+      </li>
+    </ul>
+
+    <p>
+      By understanding each stage of the purification process,
+      you can make informed decisions to turn contaminated water
+      into a vital resource for survival, resilience, and recovery
+      in emergency response situations.
+
+      Learn more about our
+      <a href="https://muchmorewater.com/products/">
+        BlueBox mobile water purification systems
+      </a>, which offer reliable water treatment for emergency situations.
+    </p>
+
+  </article>
+
+  <h2>Advanced water filtration technologies</h2>
+
+  <!-- IMAGE CONTAINER -->
+
+  <div class="image-container">
+
+    <Image
+      class="technology-image"
+      src={TechImg}
+      alt="Water filtration technology"
+    />
+
+  </div>
+
 </section>
+
+
+<style>
+
+  /* MOBILE FIRST */
+
+  .technology-intro {
+    padding: 25px 20px;
+  }
+
+  .technology-intro p {
+    margin: 0 0 15px;
+    line-height: 1.5;
+  }
+
+  .technology-intro ul {
+    padding-left: 20px;
+    margin: 15px 0;
+  }
+
+  .technology-intro li {
+    line-height: 1.5;
+    margin-bottom: 10px;
+  }
+
+  .technology-intro h2 {
+    margin: 25px 0 15px;
+  }
+
+
+  /* IMAGE */
+
+  .image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 20px 0;
+  }
+
+  .technology-image {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+  }
+
+
+  /* LINKS */
+
+  .technology-intro a {
+    color: #007FBA;
+  }
+
+  .technology-intro a:hover {
+    color: #102B3F;
+  }
+
+
+  /* DESKTOPVERSION */
+
+  @media (min-width: 768px) {
+
+    .technology-intro {
+      padding: 40px 5%;
+    }
+
+    .technology-intro h2 {
+      margin: 30px 0 15px;
+    }
+
+    .image-container {
+      margin: 30px 0;
+    }
+
+    .technology-image {
+      max-width: 600px;
+    }
+
+  }
+
+</style>

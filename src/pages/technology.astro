@@ -1,3 +1,4 @@
+
 ---
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
@@ -7,117 +8,234 @@ import WaterPurification from '../components/WaterPurification.astro';
 import PurificationAccordion from '../components/PurificationAccordion.astro';
 import TechnologyHero from '../components/TechnologyHero.astro';
 import TechnologyIntro from '../components/TechnologyIntro.astro';
+import globalStyles from '../styles/global.css';
 ---
 
 <Layout>
-	<Header />
-	<TechnologyHero />
-<TechnologyIntro />
-	
-<TechnologyAccordion
-  title="Prefiltration"
-  image="/images/slange.webp"
-  alt="Prefiltration equipment"
->
-  <p>Prefiltration is a critical step in water treatment processes, particularly before employing advanced technologies like Ultrafiltration (UF) and Reverse Osmosis (RO).</p>
+  <Header />
 
-  <p>This preliminary stage serves as the initial line of defense against contaminants present in the water source. By effectively removing larger particles, debris, and impurities, prefiltration not only extends the lifespan of UF and RO membranes but also enhances the efficiency and reliability of the entire water cleaning system. In the following sections, we will delve into various prefiltration technologies and their significance in achieving cleaner, safer water for a multitude of applications.</p>
+  <main class="technology-page">
 
-  <p>The optimal prefiltration can be decided based on a test of the intake water. If this is not available assumptions are considered.</p>
-</TechnologyAccordion>
+    <!-- HERO -->
 
+    <TechnologyHero />
 
-<TechnologyAccordion title="Media Filters">
-  <p>Media filters use layers of granular materials like sand, anthracite, or multimedia to trap particles and impurities in water through physical filtration.</p>
+    <!-- INTRO -->
 
-  <ul>
-    <li>Pros: Effective at removing sediment, silt, and larger particles. Simple operation and maintenance.</li>
-    <li>Cons: May not effectively remove dissolved contaminants or very fine particles.
-</li>
-  </ul>
-</TechnologyAccordion>
+    <div class="technology-intro">
+      <TechnologyIntro />
+    </div>
 
-<TechnologyAccordion title="Filter houses">
-  <p>Filter houses are used with either cartridges or bags inside that can be replaced:</p>
+    <!-- TECHNOLOGY CONTENT -->
 
-  <p>
-    <strong>Filter cartridges</strong>
-    consist of porous materials, such as pleated paper, fabric, or ceramic, which capture particles as water passes through.
-  </p>
+    <section class="technology-content">
 
-  <ul>
-    <li>Pros: Easy to install, replace, and maintain. Can target specific contaminants using different cartridge types.</li>
-    <li>Cons: Limited capacity and may require frequent replacement.</li>
-  </ul>
+      <TechnologyAccordion
+        title="Prefiltration"
+        image="/images/slange.webp"
+        alt="Prefiltration equipment"
+      >
+        <p>Prefiltration is a critical step in water treatment processes, particularly before employing advanced technologies like Ultrafiltration (UF) and Reverse Osmosis (RO).</p>
 
-  <p>
-    <strong>Filter bags</strong>
-    are fabric-based filtration systems that capture larger particles and solids from water.
-  </p>
+        <p>This preliminary stage serves as the initial line of defense against contaminants present in the water source. By effectively removing larger particles, debris, and impurities, prefiltration not only extends the lifespan of UF and RO membranes but also enhances the efficiency and reliability of the entire water cleaning system. In the following sections, we will delve into various prefiltration technologies and their significance in achieving cleaner, safer water for a multitude of applications.</p>
 
-  <ul>
-    <li>Pros: Cost-effective, easy to change, and capable of handling high flow rates, can be cleaned, and reused.</li>
-    <li>Cons: Limited to coarse filtration and may not effectively remove fine particles or dissolved substances.</li>
-  </ul>
-</TechnologyAccordion>
-
-<TechnologyAccordion title="Antiscalants">
-  <p>Antiscalants are chemical additives that prevent the formation of scale deposits, such as calcium and magnesium, on UF and RO membranes. Antiscalants are dosed into the water with a dosing pump.</p>
-
-  <ul>
-    <li>Pros: Protect membranes from scaling, improving their lifespan and efficiency.</li>
-    <li>Cons: Need proper dosing and monitoring to be effective. Chemical handling and disposal considerations.</li>
-  </ul>
-</TechnologyAccordion>
-
-<TechnologyAccordion title="Activated Carbon Filters">
-  <p>Activated carbon filters use porous carbon, either granulate of solid, to adsorb organic compounds, chlorine, and certain chemicals from water. Important to have chlorine removed before using RO membranes as chlorine will destroy the membranes and some UF technology.</p>
-
-  <ul>
-    <li>Pros: Effective at removing taste, odour, and many organic contaminants. Enhances overall water quality.</li>
-    <li>Cons: Limited to specific contaminants and may require periodic replacement or reactivation.</li>
-  </ul>
-</TechnologyAccordion>
-
-<TechnologyAccordion title="Sedimentation Tanks or Basins">
-  <p>Sedimentation tanks allow particles and solids in water to settle out under the influence of gravity before further treatment.</p>
-
-  <ul>
-    <li>Pros: Cost-effective for large volumes of water. Removes larger particles and allows for simpler subsequent treatment.</li>
-    <li>Cons: May require significant space, and the efficiency depends on the settling characteristics of the particles.</li>
-  </ul>
-</TechnologyAccordion>
-
-<TechnologyAccordion title="Chlorine">
-  <p>Chlorin is sometimes used as part of prefiltration as this will both kill some organics like bacterial before reaching the RO and UF filters and will keep the prefiltration equipment clean from bacteria’s settling. You do however need to have the chlorine removed if you use RO membranes. This is done by either using activated carbon as described, or by adding chemicals like Bisulfide.</p>
-
-  <p>Some prefiltration technologies, like media filters and certain filter housings, offer an additional advantage – they can be backflushed.</p>
-</TechnologyAccordion>
-
-<TechnologyAccordion title="Backflushing">
-  <p>Backflushing is a process where the flow of water is temporarily reversed to clean and unclog the filter media. This maintenance technique helps extend the lifespan of the filtration system and ensures consistent performance.</p>
-
-  <p>Pros of Backflushing:</p>
-
-  <ul>
-    <li>Extended Filter Lifespan: Backflushing removes accumulated debris, preventing clogs and prolonging the life of the filter media.</li>
-    <li>Improved Efficiency: Regular backflushing maintains optimal filtration rates, ensuring effective contaminant removal.</li>
-    <li>Cost Savings: Longer-lasting filter media reduces replacement and maintenance costs.</li>
-  </ul>
-
-  <p>Cons of Backflushing:</p>
-
-  <ul>
-    <li>Water Usage: Backflushing requires additional water, which can be a concern in water-scarce regions.</li>
-    <li>Energy Consumption: The reversal of flow may require energy to operate valves and pumps.</li>
-    <li>Complexity: Backflushing systems can be more complex and may require regular monitoring and maintenance.</li>
-  </ul>
-
-  <p>Each prefiltration method has its own advantages and limitations, and the choice depends on the specific water source, contaminants, and treatment objectives. Careful consideration of these factors is crucial in designing an effective water treatment system incorporating UF and RO technologies.</p>
-</TechnologyAccordion>
+        <p>The optimal prefiltration can be decided based on a test of the intake water. If this is not available assumptions are considered.</p>
+      </TechnologyAccordion>
 
 
-<WaterPurification />
-<PurificationAccordion />
-	<Footer />
+      <TechnologyAccordion title="Media Filters">
+
+        <p>Media filters use layers of granular materials like sand, anthracite, or multimedia to trap particles and impurities in water through physical filtration.</p>
+
+        <ul>
+          <li>Pros: Effective at removing sediment, silt, and larger particles. Simple operation and maintenance.</li>
+          <li>Cons: May not effectively remove dissolved contaminants or very fine particles.</li>
+        </ul>
+
+      </TechnologyAccordion>
+
+
+      <TechnologyAccordion title="Filter houses">
+
+        <p>Filter houses are used with either cartridges or bags inside that can be replaced:</p>
+
+        <p>
+          <strong>Filter cartridges</strong>
+          consist of porous materials, such as pleated paper, fabric, or ceramic, which capture particles as water passes through.
+        </p>
+
+        <ul>
+          <li>Pros: Easy to install, replace, and maintain. Can target specific contaminants using different cartridge types.</li>
+          <li>Cons: Limited capacity and may require frequent replacement.</li>
+        </ul>
+
+        <p>
+          <strong>Filter bags</strong>
+          are fabric-based filtration systems that capture larger particles and solids from water.
+        </p>
+
+        <ul>
+          <li>Pros: Cost-effective, easy to change, and capable of handling high flow rates, can be cleaned, and reused.</li>
+          <li>Cons: Limited to coarse filtration and may not effectively remove fine particles or dissolved substances.</li>
+        </ul>
+
+      </TechnologyAccordion>
+
+
+      <TechnologyAccordion title="Antiscalants">
+
+        <p>Antiscalants are chemical additives that prevent the formation of scale deposits, such as calcium and magnesium, on UF and RO membranes. Antiscalants are dosed into the water with a dosing pump.</p>
+
+        <ul>
+          <li>Pros: Protect membranes from scaling, improving their lifespan and efficiency.</li>
+          <li>Cons: Need proper dosing and monitoring to be effective. Chemical handling and disposal considerations.</li>
+        </ul>
+
+      </TechnologyAccordion>
+
+
+      <TechnologyAccordion title="Activated Carbon Filters">
+
+        <p>Activated carbon filters use porous carbon, either granulate of solid, to adsorb organic compounds, chlorine, and certain chemicals from water. Important to have chlorine removed before using RO membranes as chlorine will destroy the membranes and some UF technology.</p>
+
+        <ul>
+          <li>Pros: Effective at removing taste, odour, and many organic contaminants. Enhances overall water quality.</li>
+          <li>Cons: Limited to specific contaminants and may require periodic replacement or reactivation.</li>
+        </ul>
+
+      </TechnologyAccordion>
+
+
+      <TechnologyAccordion title="Sedimentation Tanks or Basins">
+
+        <p>Sedimentation tanks allow particles and solids in water to settle out under the influence of gravity before further treatment.</p>
+
+        <ul>
+          <li>Pros: Cost-effective for large volumes of water. Removes larger particles and allows for simpler subsequent treatment.</li>
+          <li>Cons: May require significant space, and the efficiency depends on the settling characteristics of the particles.</li>
+        </ul>
+
+      </TechnologyAccordion>
+
+
+      <TechnologyAccordion title="Chlorine">
+
+        <p>Chlorin is sometimes used as part of prefiltration as this will both kill some organics like bacterial before reaching the RO and UF filters and will keep the prefiltration equipment clean from bacteria’s settling. You do however need to have the chlorine removed if you use RO membranes. This is done by either using activated carbon as described, or by adding chemicals like Bisulfide.</p>
+
+        <p>Some prefiltration technologies, like media filters and certain filter housings, offer an additional advantage – they can be backflushed.</p>
+
+      </TechnologyAccordion>
+
+
+      <TechnologyAccordion title="Backflushing">
+
+        <p>Backflushing is a process where the flow of water is temporarily reversed to clean and unclog the filter media. This maintenance technique helps extend the lifespan of the filtration system and ensures consistent performance.</p>
+
+        <p>Pros of Backflushing:</p>
+
+        <ul>
+          <li>Extended Filter Lifespan: Backflushing removes accumulated debris, preventing clogs and prolonging the life of the filter media.</li>
+          <li>Improved Efficiency: Regular backflushing maintains optimal filtration rates, ensuring effective contaminant removal.</li>
+          <li>Cost Savings: Longer-lasting filter media reduces replacement and maintenance costs.</li>
+        </ul>
+
+        <p>Cons of Backflushing:</p>
+
+        <ul>
+          <li>Water Usage: Backflushing requires additional water, which can be a concern in water-scarce regions.</li>
+          <li>Energy Consumption: The reversal of flow may require energy to operate valves and pumps.</li>
+          <li>Complexity: Backflushing systems can be more complex and may require regular monitoring and maintenance.</li>
+        </ul>
+
+        <p>Each prefiltration method has its own advantages and limitations, and the choice depends on the specific water source, contaminants, and treatment objectives. Careful consideration of these factors is crucial in designing an effective water treatment system incorporating UF and RO technologies.</p>
+
+      </TechnologyAccordion>
+
+    </section>
+
+
+    <!-- WATER PURIFICATION -->
+
+    <div class="water-purification-section">
+      <WaterPurification />
+    </div>
+
+
+    <!-- PURIFICATION ACCORDION -->
+
+    <div class="purification-content">
+      <PurificationAccordion />
+    </div>
+
+  </main>
+
+  <Footer />
 </Layout>
+
+
+<style>
+
+  /* MOBILE FIRST */
+
+  .technology-page {
+    background-color: #C4DDE5;
+  }
+
+
+  /* TECHNOLOGY INTRO */
+
+  .technology-intro {
+    padding: 25px 20px;
+  }
+
+
+  /* TECHNOLOGY CONTENT */
+
+  .technology-content {
+  background-color: #FFFFFF;
+  padding: 25px 20px;
+}
+
+
+
+  /* WATER PURIFICATION */
+
+  .water-purification-section {
+    padding: 25px 20px;
+  }
+
+
+  /* PURIFICATION ACCORDION */
+
+  .purification-content {
+    padding: 25px 20px;
+  }
+
+
+
+
+  /* DESKTOPVERSION */
+
+  @media (min-width: 768px) {
+
+    .technology-intro {
+      padding: 40px 5%;
+    }
+
+   	.technology-content {
+    	padding: 40px 5%;
+  	}
+
+
+    .water-purification-section {
+      padding: 40px 5%;
+    }
+
+    .purification-content {
+      padding: 40px 5%;
+    }
+
+  }
+
+</style>
+
