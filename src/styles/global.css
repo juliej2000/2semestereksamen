@@ -30,7 +30,7 @@ main h2{
 }
 
 main p {
-  font-weight: medium;
+  font-weight: 500;
   font-size: 11px;
 }
 
@@ -40,17 +40,17 @@ main a {
 }
 
 footer h2 {
-  font-weight: medium;
+  font-weight: 500;
   font-size: 18px;
 }
 
 footer p {
-  font-weight: regular;
+  font-weight: 500;
   font-size: 11px;
 }
 
 footer a {
-  font-weight: regular;
+  font-weight: 500;
   font-size: 11px;
 }
 
