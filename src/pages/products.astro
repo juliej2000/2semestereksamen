@@ -1,22 +1,19 @@
 ---
-import Layout from '../layouts/Layout.astro';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
-import Pcard from '../components/Pcard.astro';
-import globalStyles from '../styles/global.css';
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import Pcard from "../components/Pcard.astro";
+import globalStyles from "../styles/global.css";
 
-import { createClient } from '@supabase/supabase-js';
+import { createClient } from "@supabase/supabase-js";
 
 // Opsætning af Supabase
-const supabaseUrl = 'https://xtokbbjalzkmmcsnialz.supabase.co';
-const supabaseKey = 'sb_publishable_i8ONFlKXG28rDG-UvyGSvA_7BrG5rxA';
+const supabaseUrl = "https://xtokbbjalzkmmcsnialz.supabase.co";
+const supabaseKey = "sb_publishable_i8ONFlKXG28rDG-UvyGSvA_7BrG5rxA";
 const supabase = createClient(supabaseUrl, supabaseKey);
 
 // Hent data fra tabellen products
-const { data: products, error } = await supabase
-  .from('products')
-  .select('*')
-  .order('id', { ascending: true });
+const { data: products, error } = await supabase.from("products").select("*").order("id", { ascending: true });
 
 console.log("produkter:", products);
 console.log("Fejl:", error);
@@ -25,7 +22,7 @@ console.log("Fejl:", error);
 console.log(products);
 
 if (error) {
-  console.error('Fejl ved hentning af data:', error);
+  console.error("Fejl ved hentning af data:", error);
 }
 ---
 
@@ -34,43 +31,41 @@ if (error) {
 
   <main>
     <section class="hero">
-			<div class="hero-content">
-				<img src="/images/mangebørn.webp" alt="Mange børn der står med vandglas">
-			</div>
-		</section>
+      <div class="hero-content">
+        <img src="/images/mangebørn.webp" alt="Mange børn der står med vandglas" />
+      </div>
+    </section>
 
-		<!-- banner -->
+    <!-- banner -->
     <section class="banner">
-
-      	<div class="banner_text">
-        	<h1>Safe water. Anytime. Anywhere.</h1>
-      	</div>
+      <div class="banner_text">
+        <h1>Safe water. Anytime. Anywhere.</h1>
+      </div>
     </section>
     <section class="text">
       <h2>Mobile water purification solutions</h2>
-      <p>MuchMoreWater’s BlueBox offers scalable mobile water purification solutions. Available in compact units for first responders and larger container-based systems for military and humanitarian operations, BlueBox is built for mobility, ease of use, and rapid deployment.</p>
-      <p>Our mid-sized BlueBox is the most widely deployed solution and is modular, allowing multiple units to be connected for increased capacity. <br>Providing safe drinking water Anytime. Anywhere.</p>
+      <p>
+        MuchMoreWater’s BlueBox offers scalable mobile water purification solutions. Available in compact units for first responders and larger container-based systems for military and humanitarian operations, BlueBox is built for mobility, ease of
+        use, and rapid deployment.
+      </p>
+      <p>
+        Our mid-sized BlueBox is the most widely deployed solution and is modular, allowing multiple units to be connected for increased capacity. <br />
+        Providing safe drinking water Anytime. Anywhere.
+      </p>
     </section>
-      
+
     <section class="indhold">
-        <section class="product-grid">
-          {products && products.length > 0 ? (
-           products.map((product) => <Pcard product={product} />)
-          ) : (
-          <p>Ingen produkter fundet eller fejl i forbindelsen.</p>
-          )}
-        </section>
-        <section class="infografik">
-			<div class="infografik-content">
-				<img src="/images/illustrationwebp.webp" alt="Much More Water hero sektion">
-			</div>
-		</section>
+      <section class="product-grid">{products && products.length > 0 ? products.map((product) => <Pcard product={product} />) : <p>Ingen produkter fundet eller fejl i forbindelsen.</p>}</section>
+      <section class="infografik">
+        <div class="infografik-content">
+          <img src="/images/illustrationwebp.webp" alt="Much More Water hero sektion" />
+        </div>
+      </section>
     </section>
   </main>
 
   <Footer />
 </Layout>
-
 
 <style>
   /* MOBILVERSION */
@@ -92,7 +87,7 @@ if (error) {
   .banner_text {
     text-align: center;
     padding: 20px;
-    background-color: #102B3F;
+    background-color: #102b3f;
     color: white;
   }
 
@@ -103,7 +98,7 @@ if (error) {
   /* Tekstsektion */
 
   .text {
-    background-color: #C4DDE5;
+    background-color: #c4dde5;
     padding: 20px;
   }
 
@@ -158,7 +153,6 @@ if (error) {
   /* DESKTOPVERSION */
 
   @media (min-width: 768px) {
-
     .indhold {
       margin: 40px 5%;
     }
